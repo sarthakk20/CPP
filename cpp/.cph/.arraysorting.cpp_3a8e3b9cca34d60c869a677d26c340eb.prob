@@ -1,0 +1,1 @@
+{"name":"Local: arraysorting","url":"e:\\code\\cpp\\arraysorting.cpp","tests":[{"id":1703448372724,"input":"5\n56 10 9 12 0","output":""},{"id":1703605542692,"input":"5\n5 0 9 10 11","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"e:\\code\\cpp\\arraysorting.cpp","group":"local","local":true}

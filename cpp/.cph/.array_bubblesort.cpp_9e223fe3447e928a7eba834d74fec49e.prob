@@ -1,0 +1,1 @@
+{"name":"Local: array_bubblesort","url":"e:\\code\\cpp\\array_bubblesort.cpp","tests":[{"id":1703606442099,"input":"5\n1 5 2 0 4","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"e:\\code\\cpp\\array_bubblesort.cpp","group":"local","local":true}

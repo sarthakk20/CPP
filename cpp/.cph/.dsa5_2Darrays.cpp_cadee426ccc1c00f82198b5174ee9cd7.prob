@@ -1,0 +1,1 @@
+{"name":"Local: dsa5_2Darrays","url":"e:\\code\\cpp\\dsa5_2Darrays.cpp","tests":[{"id":1704111855837,"input":"4 4\n1 2 3 5\n4 5 6 7\n8 9 7 11\n22 55 33 20","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"e:\\code\\cpp\\dsa5_2Darrays.cpp","group":"local","local":true}
