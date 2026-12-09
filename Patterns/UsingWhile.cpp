@@ -415,30 +415,170 @@ int main() {
 
     // pattern 17: star pyramid pattern
 
-    int n = 4;
-    int i = 1;
+    // int n = 4;
+    // int i = 0;
 
-    while(i<=n){
+    // while(i<n){
         
-        int j=1;
-        while(j<=i){
-            cout << " ";
-            j++;
-        }
-        int k=1;
-        while(k<=n-i+1){
-            cout << i;
-            k++;
-        }
-        i++;
-        cout << endl;
+    //     int j=1;
+    //     while(j<=i){
+    //         cout << " ";
+    //         j++;
+    //     }
+    //     int k=1;
+    //     while(k<=n-i+1){
+    //         cout << i;
+    //         k++;
+    //     }
+    //     i++;
+    //     cout << endl;
 
-    }
+    // }
     // output:
     //  1111
     //   222
     //    33
     //     4
 
+
+    // pattern 18:
+
+    // int n = 4;
+    // int i = 0;
+
+    // while (i <= n) {
+    //     int j = i;
+
+    //     int spaceCount = 0;
+    //     while (spaceCount < j) {
+    //         cout << " ";
+    //         spaceCount++;
+    //     }
+
+    //     int num = i + 1;
+    //     while (num <= n) {
+    //         cout << num;
+    //         num++;
+    //     }
+
+    //     cout << endl;
+    //     i++;
+    // }
+
+    // output:
+    //  1234
+    //   234
+    //    34
+    //     4
+
+    // pattern 19:
+
+    // int n = 4;
+    // int i = 1;
+
+    // while(i<=n){
+
+    //     int j=1;
+    //     while(j<=n-i){
+    //         cout << " ";
+    //         j++;
+    //     }
+    //     int k=n-i+1;
+    //     while(k<=n){
+    //         cout << k;
+    //         k++;
+    //     }
+    //     i++;
+    //     cout << endl;
+    // }
+    // output:
+    //    4
+    //   34
+    //  234
+    // 1234
+
+    // pattern 20:
+
+    // int n = 4;
+    // int i = 1;
+
+    // while(i<=n){
+
+    //     int j=1;
+    //     while(j<=n-i){
+    //         cout << " ";
+    //         j++;
+    //     }
+    //     int k=1;
+    //     while(k<=i){
+    //         cout << k;
+    //         k++;
+    //     }
+    //     int l=i-1;
+    //     while(l>0){
+    //         cout << l;
+    //         l--;
+    //     }
+    //     i++;
+    //     cout << endl;
+    // }
+    // output:
+    //    1
+    //   121
+    //  12321
+    // 1234321
+
+    // Question: What will be the output of the following code snippet?
+    // int a, b =1;
+    // a=10;
+
+    // if(++a){
+    //     cout<< "a = " << a << endl; //11
+    //     cout<< "b = " << b << endl; //1
+    // }
+    // else{
+    //     cout << "++b = " << ++b; //2
+    // }
+
+    // Question: What will be the output of the following code snippet?
+
+    // int a = 1;
+    // int b = 2;
+
+    // if(a-- > 0 && ++b > 2){
+    //     cout << "Inside if block" << endl;
+    //     cout << "a = " << a << endl; //0
+    //     cout << "b = " << b << endl; //3
+    // }
+    // else{
+    //     cout << "Inside else block" << endl;
+    //     cout << "++b = " << ++b; //2
+    // }
+
+     // Question: What will be the output of the following code snippet?
+
+    int a = 1;
+    int b = 2;
+
+    if(a-- > 0 || ++b > 2){
+        cout << "Inside if block" << endl;
+        cout << "a = " << a << endl; //0
+        cout << "b = " << b << endl; //2
+    }
+    else{
+        cout << "Inside else block" << endl;
+        cout << "++b = " << ++b << endl; //2
+    }
+
+    int n = 3;
+    cout << "n = " << (25 * (++n)) << endl; 
+
+    int x = 1;
+    int y = x++; //1
+    int z = ++x;//3
+
+    cout << "y = " << y << endl; //1
+    cout << "z = " << z << endl; //3
+    cout << "x = " << x << endl; //3
 
 }
